@@ -13,7 +13,7 @@
 
 * Updated demo pages to be accessed via github.io
    * http://dinukadesilva.github.io/music-ctrls/demo/knob.html 
-   * http://dinukadesilva.github.io/music-ctrls/demo/knob.html
+   * http://dinukadesilva.github.io/music-ctrls/demo/piano.html
 * Added the demo pages into github.io
 * Remaining work in https://github.com/fluid-project/infusion/pull/677
 
@@ -27,4 +27,5 @@
 * Code refactoring in knob controller
 * Added grunt-contrib-concat to make the development work easier
 * Refactoring in the project file structure
+* Updated the Documentation
 * Remaining work in https://github.com/fluid-project/infusion/pull/677
