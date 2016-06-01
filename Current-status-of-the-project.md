@@ -17,7 +17,7 @@
 * Added the demo pages into github.io
 * Remaining work in https://github.com/fluid-project/infusion/pull/677
 
-  ### notes
+ ### notes
 * [bug] There are some unusual characters showing in the knob controller when testing in firefox.
 * [feature] User should be able to click on the ring and hit the value in knob.
 * Need to maintain a blog or a wiki to keep a track of the GSOC project
@@ -29,3 +29,15 @@
 * Refactoring in the project file structure
 * Updated the Documentation
 * Remaining work in https://github.com/fluid-project/infusion/pull/677
+
+ ### notes
+
+* There should have a some kind of a indication when the value is 0 or 100
+* There should have a note how to operate these components.
+	suggestions:- 
+		* showing an html tool-tip which is external to the svg because, the tool-tip should be not get smaller or larger when the controller size is changed
+		* showing a generalized message for all the controllers(same as notifications in google drive)
+* Need to improve accessibility in the piano
+	* when the highlighted area is moved
+	* to identify what are the mapping keyboard keys are
+* Touch support is needed for knobs
