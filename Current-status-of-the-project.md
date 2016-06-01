@@ -1,6 +1,4 @@
-## Current status of the project
-
-## Community Bounding Period
+## Community bounding period
 
 * The initial implementation of the knob component
 * The initial implementation of the piano component
