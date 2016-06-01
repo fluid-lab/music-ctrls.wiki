@@ -14,6 +14,8 @@
 ## 25/05/2016
 
 * Updated demo pages to be accessed via github.io
+   * http://dinuka2013513.github.io/music-ctrls/demo/knob.html 
+   * http://dinuka2013513.github.io/music-ctrls/demo/knob.html
 * Added the demo pages into github.io
 * Remaining work in https://github.com/fluid-project/infusion/pull/677
 
