@@ -1,7 +1,5 @@
 Welcome to the music-ctrls wiki!
 
-[Road Map](roadmap)
+[Road map](Road map)
 
-[Current Status](currentstatus)
-
-[Doc](doc)
+[Current status of the project](Current status of the project)
