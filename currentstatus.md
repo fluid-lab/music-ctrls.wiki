@@ -17,6 +17,10 @@
 * Added the demo pages into github.io
 * Remaining work in https://github.com/fluid-project/infusion/pull/677
 
+notes
+* [bug] There are some unusual characters showing in the knob controller when testing in firefox.
+* [feature] User should be able to click on the ring and hit the value in knob.
+
 ## 01/06/2016
 
 * Code refactoring in knob controller
