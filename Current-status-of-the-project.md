@@ -41,3 +41,19 @@
 	* when the highlighted area is moved
 	* to identify what are the mapping keyboard keys are
 * Touch support is needed for knobs
+
+## 10/06/2016
+
+* Added d3.js to the project to make the svg manipulation easier. 
+* Refactored the project after adding d3.js.
+* Enabling the knob to recognize the value by the angle. (Using d3.js)
+
+## 15/06/2016
+
+* Improvements in the knob
+      * Added the highlighting for mouse event activation
+      * Refactoring
+* Added d3.js into the piano
+* Enabling key pressing in the piano
+* Enabling dragging in the piano (glissando)
+* refactored the piano controller code base.
