@@ -15,9 +15,9 @@ A variety of user interface component libraries, such as Nexus UI, jQuery Kontro
 This project will involve the creation of a small collection of high-quality, responsive, SVG or DOM-based musical user interface controls such as knobs, sliders, x/y pads, button matrices, envelope editors, waveform viewers.
 
 ## Road Map
-* Knob (Ring slider)
+* Knob
 * Linear slider
-* Piano keyboard 
+* Piano
 * XY pads
 * Button matrices
 * Waveform viewer
@@ -34,9 +34,9 @@ This project will involve the creation of a small collection of high-quality, re
 
 ### Summer 2016
 following are the milestones planned for the summer 2016
-* [Knob](http://dinukadesilva.github.io/music-ctrls/demo/knob.html) (Ring slider)
-* [Linear slider](http://dinukadesilva.github.io/music-ctrls/demo/linear-slider.html)
-* [Piano](http://dinukadesilva.github.io/music-ctrls/demo/piano.html)
+* Knob [(demo)](http://dinukadesilva.github.io/music-ctrls/demo/knob.html)
+* Linear slider [(demo)](http://dinukadesilva.github.io/music-ctrls/demo/linear-slider.html)
+* Piano [(demo)](http://dinukadesilva.github.io/music-ctrls/demo/piano.html)
 * XY pads
 
 [click here to see the progress of milestones](https://github.com/dinukadesilva/music-ctrls/milestones)
