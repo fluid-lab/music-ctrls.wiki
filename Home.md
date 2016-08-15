@@ -33,10 +33,10 @@ This project will involve the creation of a small collection of high-quality, re
 ## Progress
 
 ### Summer 2016
-following are the milestones planning to have completed in the summer 2016
-* Knob (Ring slider)
-* Linear slider
-* Piano keyboard 
+following are the milestones planned for the summer 2016
+* [Knob](http://dinukadesilva.github.io/music-ctrls/demo/knob.html) (Ring slider)
+* [Linear slider](http://dinukadesilva.github.io/music-ctrls/demo/linear-slider.html)
+* [Piano](http://dinukadesilva.github.io/music-ctrls/demo/piano.html)
 * XY pads
 
 [click here to see the progress of milestones](https://github.com/dinukadesilva/music-ctrls/milestones)
@@ -54,6 +54,13 @@ following are the milestones planning to have completed in the summer 2016
 * [Week 9](https://medium.com/@dinukadesilva/gsoc-2016-week-9-f2b9681534ea#.ncp22x3l1)
 * [Week 10](https://medium.com/@dinukadesilva/gsoc-2016-week-10-a959f549d276#.vmyfk91eh)
 * [Week 11](https://medium.com/@dinukadesilva/gsoc-2016-week-11-2bf22cf08a07#.bbpybi8lj)
+
+### Demos
+http://dinukadesilva.github.io/music-ctrls/demo/knob.html
+
+http://dinukadesilva.github.io/music-ctrls/demo/piano.html
+
+http://dinukadesilva.github.io/music-ctrls/demo/linear-slider.html
 
 ### Contributors
 * [@dinukadesilva](https://github.com/dinukadesilva) (Student)
