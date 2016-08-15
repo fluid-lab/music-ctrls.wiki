@@ -56,11 +56,9 @@ following are the milestones planned for the summer 2016
 * [Week 11](https://medium.com/@dinukadesilva/gsoc-2016-week-11-2bf22cf08a07#.bbpybi8lj)
 
 ### Demos
-http://dinukadesilva.github.io/music-ctrls/demo/knob.html
-
-http://dinukadesilva.github.io/music-ctrls/demo/piano.html
-
-http://dinukadesilva.github.io/music-ctrls/demo/linear-slider.html
+* http://dinukadesilva.github.io/music-ctrls/demo/knob.html
+* http://dinukadesilva.github.io/music-ctrls/demo/piano.html
+* http://dinukadesilva.github.io/music-ctrls/demo/linear-slider.html
 
 ### Contributors
 * [@dinukadesilva](https://github.com/dinukadesilva) (Student)
