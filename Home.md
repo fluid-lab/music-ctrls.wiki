@@ -56,10 +56,10 @@ following are the milestones planning to have completed in the summer 2016
 * [Week 11](https://medium.com/@dinukadesilva/gsoc-2016-week-11-2bf22cf08a07#.bbpybi8lj)
 
 ### Contributors
-[@dinukadesilva](https://github.com/dinukadesilva) (Student)
-[@simonbates](https://github.com/simonbates) (Student)
-[@colinbdclark](https://github.com/colinbdclark) (Student)
-[@sepidehshahi](https://github.com/sepidehshahi) (Student)
-[@michelled](https://github.com/michelled) (Student)
+* [@dinukadesilva](https://github.com/dinukadesilva) (Student)
+* [@simonbates](https://github.com/simonbates) (Mentor)
+* [@colinbdclark](https://github.com/colinbdclark) (Mentor)
+* [@sepidehshahi](https://github.com/sepidehshahi) (Mentor)
+* [@michelled](https://github.com/michelled) (Mentor)
 
 
