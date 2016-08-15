@@ -6,11 +6,11 @@ Within the summer, I’m planning to work on following UI controllers.
 * Linear slider
 * Piano keyboard 
 * XY pads
-* Button matrices
-* Waveform viewer
-
 
 If I’m able to complete the identified components and have time left over, I will be working on following components as well.
+
+* Button matrices
+* Waveform viewer
 * Envelop editor
 * Waveform editor
 * Variations of sliders
