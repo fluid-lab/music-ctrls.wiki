@@ -3,8 +3,16 @@
 Welcome to the music-ctrls wiki!
 
 ## Background
+This project was initiated by [Inclusive Design Institute]() as a GSOC project 2016. 
+
+click [here](https://summerofcode.withgoogle.com/projects/#5928920566202368) to see the GSOC profile.
 
 ## Scope
+With the introduction of the Web Audio API and music frameworks such as Flocking, it's possible to make music and develop custom instruments entirely using Web technologies.
+
+A variety of user interface component libraries, such as Nexus UI, jQuery Kontrol, Interface.js and G200K's Polymer controls, have been developed to assist in the creation of musical interfaces. However, the majority of them aren't very "web-like." Many are based on Canvas or bitmap images, and aren't compatible with responsive design techniques, can't be easily re-styled or customized using tools like CSS, and aren't accessible via the keyboard or with assistive technologies such as a screen-reader.
+
+This project will involve the creation of a small collection of high-quality, responsive, SVG or DOM-based musical user interface controls such as knobs, sliders, x/y pads, button matrices, envelope editors, waveform viewers.
 
 ## Road Map
 * Knob (Ring slider)
@@ -46,3 +54,12 @@ following are the milestones planning to have completed in the summer 2016
 * [Week 9](https://medium.com/@dinukadesilva/gsoc-2016-week-9-f2b9681534ea#.ncp22x3l1)
 * [Week 10](https://medium.com/@dinukadesilva/gsoc-2016-week-10-a959f549d276#.vmyfk91eh)
 * [Week 11](https://medium.com/@dinukadesilva/gsoc-2016-week-11-2bf22cf08a07#.bbpybi8lj)
+
+### Contributors
+[@dinukadesilva](https://github.com/dinukadesilva) (Student)
+[@simonbates](https://github.com/simonbates) (Student)
+[@colinbdclark](https://github.com/colinbdclark) (Student)
+[@sepidehshahi](https://github.com/sepidehshahi) (Student)
+[@michelled](https://github.com/michelled) (Student)
+
+
