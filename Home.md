@@ -3,7 +3,7 @@
 Welcome to the music-ctrls wiki!
 
 ## Background
-This project was initiated by [Inclusive Design Institute]() as a GSOC project 2016. 
+This project was initiated by [Inclusive Design Institute](http://inclusivedesign.ca/) as a GSOC project 2016. 
 
 click [here](https://summerofcode.withgoogle.com/projects/#5928920566202368) to see the GSOC profile.
 
