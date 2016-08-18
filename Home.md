@@ -58,7 +58,7 @@ following are the milestones planned for the summer 2016
 * [Week 10](https://medium.com/@dinukadesilva/gsoc-2016-week-10-a959f549d276#.vmyfk91eh)
 * [Week 11](https://medium.com/@dinukadesilva/gsoc-2016-week-11-2bf22cf08a07#.bbpybi8lj)
 * [Week 12](https://medium.com/@dinukadesilva/gsoc-2016-week-12-29e7c4f6b670#.6vige8c44)
-* Final Week
+* [Final Week](https://medium.com/@dinukadesilva/gsoc-2016-week-13-b657d911c387#.5smhtsixe)
 
 ### Demos
 * http://dinukadesilva.github.io/music-ctrls/demo/knob.html
