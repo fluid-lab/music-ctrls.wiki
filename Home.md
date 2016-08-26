@@ -20,10 +20,10 @@ This project will involve the creation of a small collection of high-quality, re
 * Knob
 * Linear slider
 * Piano
-* XY pads
 * Documentation
 
 ### Future Work
+* XY pads
 * Button matrices
 * Waveform viewer
 * Envelop editor
@@ -45,7 +45,7 @@ following are the milestones planned for the summer 2016
 * Knob [(demo)](http://dinukadesilva.github.io/music-ctrls/demo/knob.html)
 * Linear slider [(demo)](http://dinukadesilva.github.io/music-ctrls/demo/linear-slider.html)
 * Piano [(demo)](http://dinukadesilva.github.io/music-ctrls/demo/piano.html)
-* XY pads
+* XY pads (Design has started)
 * Documentation
 
 [click here to see the progress of milestones](https://github.com/dinukadesilva/music-ctrls/milestones)
